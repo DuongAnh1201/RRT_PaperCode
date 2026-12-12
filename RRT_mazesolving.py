@@ -701,7 +701,7 @@ if __name__ == "__main__":
 
     EXPERIMENTS = [
         {   # Issue #62: wide step sweep, tests the gap-scale hypothesis
-            "name": "widesweep", "enabled": True,
+            "name": "widesweep", "enabled": False,
             "sampler": "continuous", "tau": 0.2, "mazes": [2, 3],
             "steps": [0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0,
                       1.1, 1.2, 1.4, 1.6, 1.8, 2.0],
@@ -709,7 +709,7 @@ if __name__ == "__main__":
             "n": 1000,
         },
         {   # Issue #61: continuous sampler at tau = 0.3 (tau = 0.2 already done)
-            "name": "power", "enabled": False,
+            "name": "power", "enabled": True,
             "sampler": "continuous", "tau": 0.3, "mazes": [1, 2, 3],
             "steps": [0.4, 0.5, 0.6],
             "random_rates": ALL_RR,
@@ -717,7 +717,7 @@ if __name__ == "__main__":
         },
         {   # Commensurability sweep: integer sampler, lattice-commensurate
             # steps (0.25, 0.5, 1.0) vs non-commensurate (0.33, 0.4, 0.6)
-            "name": "commensurability", "enabled": False,
+            "name": "commensurability", "enabled": True,
             "sampler": "integer", "tau": 0.2, "mazes": [1, 2, 3],
             "steps": [0.25, 0.33, 0.4, 0.5, 0.6, 1.0],
             "random_rates": ALL_RR,

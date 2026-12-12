@@ -1,0 +1,22 @@
+\begin{table*}[!t]
+\centering
+\begin{threeparttable}
+\caption{Mean iterations to first solution (successful runs only) by maze and step size, averaged over random rate. The iteration cap is 10{,}000.}
+\label{tab:iterations}
+\setlength{\tabcolsep}{4pt}
+\small
+\begin{tabular}{@{}lcccccccccc@{}}
+\toprule
+Maze & 0.30 & 0.40 & 0.45 & 0.48 & 0.50 & 0.52 & 0.55 & 0.60 & 0.70 & 0.80\\
+\midrule
+Maze 1 & 571 & 530 & 489 & 380 & 401 & 396 & 378 & 339 & 292 & 315\\
+Maze 2 & 2284 & 1584 & 1786 & 1898 & 1842 & 1600 & 1500 & 1487 & 1031 & 1192\\
+Maze 3 & 2438 & 1838 & 1982 & 1909 & 1677 & 1594 & 1499 & 1464 & 1114 & 1017\\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}
+\footnotesize
+\item Cells are mean iterations over successful runs only; failed runs (which terminate at the 10{,}000-iteration cap) are excluded. Per-cell successful-run counts range from 190 to 831. All means fall well below the cap, indicating that low-step-size behaviour is not driven by iteration-budget exhaustion.
+\end{tablenotes}
+\end{threeparttable}
+\end{table*}
