@@ -1,0 +1,21 @@
+dataset,maze,file,runs_per_cell,wins,n_random_rates,p_value,significant_0.05
+Original,Maze 1,rrt_results_maze1_postfix.csv,100,2,10,0.8959508205050042,False
+Original,Maze 2,rrt_results_maze2_postfix.csv,100,9,10,0.00035563684397703593,True
+Original,Maze 3,rrt_results_maze3_postfix.csv,100,9,10,0.00035563684397703593,True
+Integer tau=0.2,Maze 1,rrt_results_maze1_tol0.2.csv,100,4,10,0.4407356602143985,False
+Integer tau=0.2,Maze 2,rrt_results_maze2_tol0.2.csv,100,9,10,0.00035563684397703593,True
+Integer tau=0.2,Maze 3,rrt_results_maze3_tol0.2.csv,100,10,10,1.693508780843028e-05,True
+Integer tau=0.3,Maze 1,rrt_results_maze1_tol0.3.csv,100,4,10,0.4407356602143985,False
+Integer tau=0.3,Maze 2,rrt_results_maze2_tol0.3.csv,100,10,10,1.693508780843028e-05,True
+Integer tau=0.3,Maze 3,rrt_results_maze3_tol0.3.csv,100,6,10,0.07656353198191335,False
+Replication n=1000,Maze 2,rrt_results_maze2_power_n1000_coupled.csv,1000,10,10,1.693508780843028e-05,True
+Replication n=1000,Maze 3,rrt_results_maze3_power_n1000_coupled.csv,1000,10,10,1.693508780843028e-05,True
+Continuous tau=0.2,Maze 1,rrt_results_maze1_power_n1000_decoupled_non_lattice_t0.2.csv,1000,2,10,0.8959508205050042,False
+Continuous tau=0.2,Maze 2,rrt_results_maze2_power_n1000_decoupled_non_lattice_t0.2.csv,1000,0,10,1.0,False
+Continuous tau=0.2,Maze 3,rrt_results_maze3_power_n1000_decoupled_non_lattice_t0.2.csv,1000,2,10,0.8959508205050042,False
+Continuous tau=0.3,Maze 1,rrt_results_maze1_power_continuous_tol0.3.csv,1000,1,10,0.9826584700841674,False
+Continuous tau=0.3,Maze 2,rrt_results_maze2_power_continuous_tol0.3.csv,1000,0,10,1.0,False
+Continuous tau=0.3,Maze 3,rrt_results_maze3_power_continuous_tol0.3.csv,1000,0,10,1.0,False
+Commensurability,Maze 1,rrt_results_maze1_commensurability_integer_tol0.2.csv,1000,3,10,0.7008586089518871,False
+Commensurability,Maze 2,rrt_results_maze2_commensurability_integer_tol0.2.csv,1000,10,10,1.693508780843028e-05,True
+Commensurability,Maze 3,rrt_results_maze3_commensurability_integer_tol0.2.csv,1000,10,10,1.693508780843028e-05,True
